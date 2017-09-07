@@ -2,3 +2,6 @@ Welcome to the team_project wiki!
 
 ・Airi KINJO
 琉大3年次
+
+・Minemichi
+男
