@@ -11,3 +11,6 @@ Welcome to the team_project wiki!
 
 ・????????
 男　一人っ子
+
+・Natsuki SAKATA
+東京女子大4年
