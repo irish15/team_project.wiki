@@ -5,3 +5,6 @@ Welcome to the team_project wiki!
 
 ・Minemichi
 男
+
+・Yukiya OOSHIRO
+　琉大3年次
