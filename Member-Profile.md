@@ -7,7 +7,7 @@ Welcome to the team_project wiki!
 男
 
 ・Yukiya OOSHIRO
-　琉大3年次
+ 琉大3年次
 
 ・????????
 男　一人っ子
